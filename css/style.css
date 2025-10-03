@@ -1,0 +1,93 @@
+@import url(reset.css);
+@import url(fonts.css);
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,600;1,400&display=swap');
+body{
+    font-family: "Montserrat";
+    text-align: justify;
+        
+}
+h1{
+    color: red;
+    font-family: "KyivType", sans-serif, Arial;
+    font-size: 40px;
+    text-transform: uppercase;
+    text-align: center;
+    text-shadow: 4px 4px 3px #9a6413;
+}
+.header-title{
+    color: #9a6413;
+    font-family: "Roboto", sans-serif, Arial;
+    font-style: italic;
+    font-size: 20px;
+     
+}
+.main-list{
+    color: #161a90;
+    font-size: 28px;
+    font-family: "Andika", serif;
+    font-weight: 700;
+    text-align: center;
+    white-space: nowrap;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+    letter-spacing: 1.4px;
+}
+[class*="title-sec"]{
+    color: #51085d;
+    font-family:"KyivType", sans-serif, Arial;
+    text-transform: uppercase; 
+    text-decoration: underline;
+}
+.title-subsection-1,
+.title-subsection-2,
+.title-subsection-3{
+    color: #06511c;
+     font-family: "Roboto", sans-serif, Arial;
+    font-style: italic;
+    font-size: 35px;
+    text-shadow:4px 5px 4px #161a90;
+
+}
+.text-section-1{
+    color: aquamarine;
+    font-family: "Roboto", sans-serif, Arial;
+    font-weight: 600;
+    font-size: 24px;
+   
+    text-transform: capitalize;
+    line-height: 1.25;
+
+}
+.text-section-2,
+.text-section-3{
+    color: rgba(50, 14, 232, 0.2);
+    font-style: italic;
+    font-weight: 600;
+    font-size: 20px;
+   
+}
+.text-subsection-1,
+.text-subsection-2,
+.text-subsection-3{
+    color: rgba(232, 14, 14, 0.2);
+    font-weight: 600;
+    font-size: 20px;
+   
+}
+.list-subsection-3{
+    color: rgb(159, 6, 247);
+    font-family: "Montserrat",sans-serif, Arial;
+    text-align: center;
+    font-weight: 800;
+    font-size: 30px;
+    text-decoration: line-through;
+    text-decoration-thickness: 8px;
+
+}
+.up{
+    font-family:"KyivType", sans-serif, Arial;
+    text-decoration: overline;
+    text-decoration-thickness: 4px;
+    text-transform: uppercase;
+    font-size: 23px;
+}
